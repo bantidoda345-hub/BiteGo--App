@@ -112,7 +112,7 @@
       margin: 0 auto;
     }
 
-    /* Cleanly Spaced 3 Feature Cards Row (No Overlap) */
+    /* Cleanly Spaced 3 Feature Cards Row */
     .features-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -464,7 +464,7 @@
       <p>100% Pure Veg • Fast Village &amp; City Delivery straight to your doorstep</p>
     </div>
 
-    <!-- 3 Feature Highlights (Fixed Spacing, Full Visible Icons) -->
+    <!-- 3 Feature Highlights -->
     <div class="features-grid">
       <div class="feature-card">
         <div class="feature-icon icon-gps">📍</div>
@@ -480,14 +480,14 @@
       </div>
     </div>
 
-    <!-- Download Card -->
+    <!-- Download Card (Direct Same-Server Download) -->
     <div class="section">
       <div class="card" style="text-align: center;">
         <span class="pill-tag">Official Android App</span>
         <h2>Download BiteGo</h2>
         <p class="subtext">Tap the button below to download the official BiteGo Android app directly on your phone.</p>
 
-        <a href="https://github.com/bantidoda345-hub/BiteGo--App/releases/download/Bitego/bitego.V1.apk" class="download-btn" id="dlBtn" onclick="startDownload()">
+        <a href="./bitego.V1.apk" download="BiteGo.apk" class="download-btn" id="dlBtn" onclick="startDownload()">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -497,7 +497,7 @@
         </a>
 
         <div class="dl-status" id="dlStatus">
-          ✔ Download started! Check your browser notifications to install.
+          ✔ Download started! Tap "Download anyway" if prompted.
         </div>
 
         <div class="trust-strip">
@@ -520,7 +520,7 @@
         </ul>
       </div>
 
-      <!-- Admin & Support Section (Hidden Number on Call Button) -->
+      <!-- Admin & Support Section -->
       <div class="card">
         <span class="pill-tag">Admin &amp; Customer Support</span>
         <div class="admin-header">
